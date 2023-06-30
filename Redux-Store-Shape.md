@@ -1,15 +1,12 @@
 store = {
   session: {},
   spots: {
-
     allSpots: {
       [spotId]: {
         spotData,
       },
-      
       optionalOrderedList: [],
     },
-    
     singleSpot: {
       spotData,
       SpotImages: [imagesData],
@@ -18,9 +15,7 @@ store = {
       },
     },
   },
-
   reviews: {
-
     spot: {
       [reviewId]: {
         reviewData,
