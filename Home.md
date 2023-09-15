@@ -9,18 +9,14 @@ Spots:
 - Users should be able to update spots they created.
 - Users should be able to delete spots they created.
 
-Channels:
-- Users should be able to view all public channels in a server.
-- Users should be able to create new channels in a server they own.
-- Users should be able to update channels they created (on right click).
-- Users should be able to delete channels they created (on right click).
+Reviews:
+- Users should be able to view all reviews.
+- Users should be able to create a new review for a spot.
+- Users should be able to update reviews they created.
+- Users should be able to delete reviews they created.
 
-Messages:
-- Users should be able to view all messages in a channel.
-- Users should be able to create new messages.
-- Users should be able to delete messages they sent (on right click).
-
-Reactions:
-- Users should be able to view all reactions on a message.
-- Users should be able to add reactions to a message (on right click).
-- Users should be able to remove their reaction(s) from a message on click.
+Bookings:
+- Users should be able to view all bookings they made.
+- Users should be able to create a new booking for a spot.
+- Users should be able to update bookings they created.
+- Users should be able to delete bookings they created.
