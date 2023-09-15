@@ -5,7 +5,7 @@ Frontend Routes:
 - Edit a Spot: "/spots/:spotId/edit"
 - Single Spot: "/spots/:spotId"
 - Review:"/spots/:spotId/reviews"
--Bookings of current user: "/bookings/current"
+- Bookings of current user: "/bookings/current"
 
 
 Backend Routes:
